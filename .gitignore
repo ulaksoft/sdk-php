@@ -1,0 +1,16 @@
+/vendor/
+composer.lock
+.phpunit.cache/
+.phpunit.result.cache
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+auth.json
+node_modules/
+build/
+dist/
+.env
+.env.*
